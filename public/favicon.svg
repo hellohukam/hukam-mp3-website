@@ -1,20 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <defs>
-    <linearGradient id="hmp3-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#131824"/>
-      <stop offset="100%" stop-color="#0a0d14"/>
-    </linearGradient>
-    <linearGradient id="hmp3-acc" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#5ab9fc"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="30" fill="url(#hmp3-bg)"/>
-  <rect x="4" y="4" width="120" height="120" rx="26" stroke="url(#hmp3-acc)" stroke-width="4" opacity="0.9"/>
-  <!-- Audio spectrum pillars -->
-  <rect x="24" y="54" width="9" height="24" rx="4.5" fill="#5ab9fc" opacity="0.45"/>
-  <rect x="95" y="54" width="9" height="24" rx="4.5" fill="#5ab9fc" opacity="0.45"/>
-  <!-- Crisp geometric music note + downbeat bar -->
-  <path d="M54 32v37.5a11.5 11.5 0 1 1-7-10.6V37a5 5 0 0 1 4.2-4.9l28.5-4.6A5 5 0 0 1 86 32.4V63a11.5 11.5 0 1 1-7-10.6V37.6L54 41.5V32Z" fill="url(#hmp3-acc)"/>
-  <path d="M40 95h48" stroke="#e9edf3" stroke-width="5.5" stroke-linecap="round"/>
+  <rect width="128" height="128" rx="32" fill="#111318"/>
+  <rect x="2" y="2" width="124" height="124" rx="30" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <!-- Custom Geometric "H" Waveform + Signal Red Center Beat -->
+  <rect x="30" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+  <rect x="56.5" y="48" width="15" height="46" rx="7.5" fill="#E11D48"/>
+  <rect x="56.5" y="32" width="15" height="11" rx="5.5" fill="#FB7185"/>
+  <rect x="83" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
 </svg>

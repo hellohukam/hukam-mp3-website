@@ -1,659 +1,608 @@
 <!doctype html>
-<!-- kind: software
-     deal: palette blue-black-cornflower (near-black ground and cool cornflower accent fit a native Windows audio utility), type urbanist (second pairing from start.mjs deal; fits hero-lines cleanly), hero triptych, nav nav-cards, footer footer-dark, close close-word, rhythm space, buttons tonal, mark dots, moment word-highlight -->
-<html lang="en" data-type="software" data-radius="round" data-buttons="tonal" data-motion>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hukam MP3: YouTube to 320 kbps MP3 downloader for Windows</title>
-<meta name="description" content="Download YouTube videos, music, shorts and bulk .txt link lists as 320 kbps MP3 files with album art on Windows. Free 2.97 MB installer, zero ads and zero telemetry.">
-<link rel="canonical" href="https://ytmp3.likehukam.com/">
-<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Plain Text Summary">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows</title>
+  <meta name="description" content="Download YouTube videos, music, shorts, and bulk .txt lists as 320 kbps MP3 files with album art on Windows. Free 2.97 MB installer, zero ads, and zero telemetry." />
+  <link rel="canonical" href="https://ytmp3.likehukam.com/" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Plain Text Summary" />
 
-<!-- Favicons, App Icons & Manifest -->
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0a0d14">
+  <!-- Custom Favicons & Web Manifest -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#ffffff" />
 
-<!-- Open Graph & Twitter -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Hukam MP3">
-<meta property="og:url" content="https://ytmp3.likehukam.com/">
-<meta property="og:title" content="Hukam MP3: YouTube to 320 kbps MP3 downloader for Windows">
-<meta property="og:description" content="Save single tracks or bulk .txt lists as 320 kbps MP3s with album art. 2.97 MB Windows installer, smart fallback and one-click engine updates.">
-<meta property="og:image" content="https://ytmp3.likehukam.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hukam MP3: YouTube to 320 kbps MP3 downloader for Windows">
-<meta name="twitter:description" content="Free 2.97 MB Windows app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry.">
-<meta name="twitter:image" content="https://ytmp3.likehukam.com/og-image.png">
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hukam MP3" />
+  <meta property="og:url" content="https://ytmp3.likehukam.com/" />
+  <meta property="og:title" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
+  <meta property="og:description" content="Save single tracks or bulk .txt lists as 320 kbps MP3s with album art. Free 2.97 MB Windows installer, smart fallback, and one-click engine updates." />
+  <meta property="og:image" content="https://ytmp3.likehukam.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
+  <meta name="twitter:description" content="Free 2.97 MB Windows app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry." />
+  <meta name="twitter:image" content="https://ytmp3.likehukam.com/og-image.png" />
 
-<meta name="site-kind" content="software">
-<meta name="page-type" content="software">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-<!-- Structured Data JSON-LD (SoftwareApplication + FAQPage + HowTo + BreadcrumbList) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareApplication",
-      "name": "Hukam MP3",
-      "alternateName": "Hukam YT MP3 Downloader Pro",
-      "applicationCategory": "MultimediaApplication",
-      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
-      "softwareVersion": "2.0.0",
-      "fileSize": "2.97MB",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
+  <link rel="stylesheet" href="/src/styles.css" />
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Hukam MP3",
+        "alternateName": "Hukam YT MP3 Downloader Pro",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "softwareVersion": "2.0.0",
+        "fileSize": "2.97MB",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "downloadUrl": "https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe",
+        "url": "https://ytmp3.likehukam.com/",
+        "image": "https://ytmp3.likehukam.com/og-image.png",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": { "@type": "Person", "name": "Waleed Ahmad", "url": "https://likehukam.com/" },
+        "publisher": { "@type": "Organization", "name": "Hukam Labs", "url": "https://labs.likehukam.com/" },
+        "description": "Native Rust and Tauri desktop application for Windows that downloads single or bulk YouTube links as 320 kbps MP3 files with ID3 tags, album art, smart fallback, private cookies, and one-click engine updates."
       },
-      "downloadUrl": "https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe",
-      "url": "https://ytmp3.likehukam.com/",
-      "image": "https://ytmp3.likehukam.com/og-image.png",
-      "license": "https://opensource.org/licenses/MIT",
-      "author": {
-        "@type": "Person",
-        "name": "Waleed Ahmad",
-        "url": "https://likehukam.com/"
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Hukam MP3 free and open source?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Hukam MP3 is released under the MIT license with zero ads, zero paywalls, and zero telemetry. Full source code is published on GitHub." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need Python or FFmpeg installed separately?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Hukam MP3 is compiled in Rust and automatically downloads portable yt-dlp and FFmpeg on first run if they are not already on your PC." }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if YouTube changes its player later?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open Settings and click Update Engine. The downloader updates in seconds without reinstalling Hukam MP3." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are custom YouTube cookies stored?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Custom Netscape cookies stay strictly inside your local Windows AppData folder. If cookies expire, Hukam MP3 automatically switches to Android VR, iOS, and Android fallback." }
+          }
+        ]
       },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Hukam Labs",
-        "url": "https://labs.likehukam.com/"
+      {
+        "@type": "HowTo",
+        "name": "How to download YouTube videos as 320 kbps MP3 on Windows",
+        "step": [
+          { "@type": "HowToStep", "name": "Download Hukam MP3", "text": "Grab the 2.97 MB Windows Setup installer or 10.47 MB portable .exe directly from ytmp3.likehukam.com." },
+          { "@type": "HowToStep", "name": "Add links or import a .txt list", "text": "Paste single or multiple YouTube URLs, or click Import .txt to load a bulk list." },
+          { "@type": "HowToStep", "name": "Pick bitrate and save", "text": "Choose 128k, 192k, 256k, or 320k Best, click Download MP3, and save directly to a folder or export all tracks as a ZIP." }
+        ]
       },
-      "description": "Native Rust and Tauri desktop application for Windows that downloads single or bulk YouTube links as 320 kbps MP3 files with ID3 tags, album art, smart client fallback, private cookies and one-click engine updates."
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is Hukam MP3 free and open source?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Hukam MP3 is released under the MIT license with no ads, no paywalls and zero telemetry. The full source code is published on GitHub."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need to install FFmpeg or Python separately?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Hukam MP3 is a compiled Rust desktop app and automatically downloads portable yt-dlp and FFmpeg on first run if they are not already on your PC."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens when YouTube changes its stream format?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Open Settings and click Update engine. Hukam MP3 updates the underlying yt-dlp binary in seconds without reinstalling the app."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where are custom YouTube cookies stored?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Custom Netscape cookies stay strictly on your own computer in your local AppData folder. If cookies expire, Hukam MP3 switches automatically to Android VR, iOS and Android fallback."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "How to convert YouTube links to 320 kbps MP3 on Windows with Hukam MP3",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "name": "Install Hukam MP3",
-          "text": "Download the 2.97 MB Windows Setup installer or the 10.47 MB portable .exe directly from ytmp3.likehukam.com."
-        },
-        {
-          "@type": "HowToStep",
-          "name": "Add YouTube links or import a .txt file",
-          "text": "Paste one or more YouTube URLs into Hukam MP3, or click Import .txt to load a bulk list."
-        },
-        {
-          "@type": "HowToStep",
-          "name": "Choose MP3 quality and save",
-          "text": "Pick 128k, 192k, 256k or 320k Best, click Download MP3, and save directly to your folder or export all tracks as a ZIP archive."
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Hukam Labs", "item": "https://labs.likehukam.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Hukam MP3", "item": "https://ytmp3.likehukam.com/" }
-      ]
-    }
-  ]
-}
-</script>
-
-<!-- Fonts & tasteskill System -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/system.css">
-<link rel="stylesheet" href="/assets/ui/cards.css">
-<link rel="stylesheet" href="/assets/motion/motion.css">
-<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="/assets/layout/layout.css">
-<link rel="stylesheet" href="/assets/icons/icon.css">
-<link rel="stylesheet" href="/assets/ui/base.css">
-
-<!-- Dealt Palette & Type (blue-black-cornflower + urbanist) -->
-<style>
-:root {
-  --p-bg: #0a0d14; --p-surface: #131824; --p-ink: #e9edf3; --p-muted: #8891a1;
-  --p-accent: #5ab9fc; --p-accent-ink: #0a0d14; --p-action: #5ab9fc; --p-action-ink: #0a0d14;
-  --p-inv-bg: #e9edf3; --p-inv-surface: #d7dbe1; --p-inv-ink: #0a0d14; --p-inv-muted: #54575f;
-  --p-inv-accent: #0a0d14; --p-inv-accent-ink: #e9edf3; --p-inv-action: #0a0d14; --p-inv-action-ink: #e9edf3;
-  --font-display: "Urbanist", system-ui, sans-serif;
-  --font-text: "Urbanist", system-ui, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 500;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
-}
-</style>
-
-<!-- Motion & Moment Guards -->
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="/assets/backgrounds/backgrounds.js"></script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="/assets/moments/moments.js">
-<link rel="modulepreload" href="/assets/moments/lib.js">
-<link rel="modulepreload" href="/assets/moments/word-highlight/moment.js">
-
-<!-- Page visual styles -->
-<style>
-  .brand-svg { width: 24px; height: 24px; border-radius: 6px; display: block; flex-shrink: 0; }
-  .ly-collage { container-type: inline-size; }
-  .ly-collage .ly-piece {
-    border-radius: 2.2cqw;
-    border: 1px solid rgb(233 237 243 / .12);
-    box-shadow: 0 2px 6px rgb(0 0 0 / .28), 0 24px 52px -22px rgb(0 0 0 / .72);
-    overflow: hidden;
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Hukam Labs", "item": "https://labs.likehukam.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Hukam MP3", "item": "https://ytmp3.likehukam.com/" }
+        ]
+      }
+    ]
   }
-
-  /* Collage UI Pieces */
-  .pc-queue {
-    background: #131824; color: #e9edf3; padding: 4.5cqw;
-    display: grid; align-content: start; gap: 2.4cqw;
-    font: 400 max(13px, 2cqw)/1.35 var(--font-text);
-  }
-  .pc-queue__head { display: flex; justify-content: space-between; align-items: center; }
-  .pc-queue__head strong { font-size: max(13px, 2.3cqw); font-weight: 500; }
-  .pc-queue__tag { font: 500 max(12px, 1.7cqw)/1 var(--font-mono); color: #5ab9fc; }
-  .pc-track {
-    background: #0d121c; border: 1px solid rgb(233 237 243 / .08);
-    border-radius: 1.6cqw; padding: 2.2cqw 2.6cqw; display: grid; gap: 1.2cqw;
-  }
-  .pc-track__row { display: flex; justify-content: space-between; gap: 2cqw; align-items: baseline; }
-  .pc-track__row b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .pc-track__row span { font: 500 max(12px, 1.7cqw)/1 var(--font-mono); color: #5ab9fc; white-space: nowrap; }
-  .pc-track__bar { height: 1cqw; min-height: 5px; background: rgb(233 237 243 / .08); border-radius: 99px; overflow: hidden; }
-  .pc-track__bar i { display: block; height: 100%; background: #5ab9fc; border-radius: 99px; }
-
-  .pc-qual {
-    background: #182032; color: #e9edf3; padding: 3.2cqw;
-    display: grid; gap: 1.4cqw; font: 400 max(13px, 1.9cqw)/1.3 var(--font-text);
-  }
-  .pc-qual__lbl { color: #8891a1; font-size: max(12px, 1.7cqw); }
-  .pc-qual__vals { font: 500 max(13px, 2cqw)/1.2 var(--font-mono); color: #e9edf3; }
-  .pc-qual__vals em { font-style: normal; color: #5ab9fc; }
-
-  .pc-txt {
-    background: #0f1522; color: #e9edf3; padding: 3.2cqw;
-    display: grid; gap: 1.4cqw; font: 400 max(12px, 1.7cqw)/1.4 var(--font-mono);
-  }
-  .pc-txt__head { font-family: var(--font-text); font-weight: 500; color: #e9edf3; font-size: max(13px, 2cqw); }
-  .pc-txt__line { color: #8891a1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .pc-txt__foot { color: #5ab9fc; padding-right: 10cqw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-  .pc-fb {
-    background: #131824; color: #e9edf3; padding: 4cqw;
-    display: grid; gap: 2cqw; font: 400 max(13px, 1.95cqw)/1.3 var(--font-text);
-  }
-  .pc-fb__step {
-    display: flex; justify-content: space-between; align-items: center;
-    padding: 1.8cqw 2.4cqw; border-radius: 1.4cqw;
-    background: #0d121c; border: 1px solid rgb(233 237 243 / .08);
-  }
-  .pc-fb__step em { font: 500 max(12px, 1.7cqw)/1 var(--font-mono); color: #5ab9fc; }
-
-  /* Feature card panels: lit slate-ice ground behind dark app mock (>10:1 contrast) */
-  #features .panel { --p-h: 280px; background: #dfe5ef; border: 1px solid rgb(233 237 243 / .18); padding: 20px; display: grid; align-content: center; }
-  @media (max-width: 639px) {
-    .pc-queue .pc-track:nth-of-type(n+3) { display: none; }
-    .pc-txt .pc-txt__line:nth-of-type(n+2) { display: none; }
-    #features .panel { --p-h: 145px; padding: 10px; }
-    #features .app-mock { padding: 10px; gap: 6px; font-size: 13px; }
-    #features .app-mock__row { padding: 6px 8px; }
-  }
-
-  /* Match hero primary button height to page primary button */
-  .hero--triptych .hero__cta .btn { min-height: 44px; height: auto; font-size: 16px; }
-  @media (max-width: 360px) {
-    .nav .wrap { padding-inline: 14px; }
-    .nav__logo { font-size: 15px; gap: 6px; }
-  }
-
-  .app-mock { background: #0a0d14; border: 1px solid rgb(233 237 243 / .09); border-radius: 12px; padding: 14px; display: grid; gap: 9px; font-size: 14px; }
-  .app-mock__row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; background: #131824; }
-  .app-mock__row strong { font-weight: 500; color: #e9edf3; }
-  .app-mock__tag { font: 500 12px/1 var(--font-mono); color: #5ab9fc; }
-  .app-mock__sub { font: 400 12px/1.2 var(--font-mono); color: #8891a1; }
-
-  /* Download boxes */
-  .dl-box {
-    background: var(--p-surface); border: 1px solid rgb(233 237 243 / .1);
-    border-radius: var(--radius-l, 16px); padding: 24px;
-    display: grid; gap: 14px; align-content: start;
-  }
-  .dl-box h3 { font-size: var(--t-card, 18px); line-height: 1.25; margin: 0; }
-  .dl-box--primary { border-color: rgb(90 185 252 / .45); }
-  .dl-box__top { display: flex; align-items: center; gap: 14px; }
-  .dl-box__icon { width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0; }
-  .dl-box__desc { color: #e9edf3; font-size: 15.5px; line-height: 1.5; margin: 0; }
-  .dl-specs { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; font-size: 13.5px; color: #8891a1; }
-  .dl-specs code { font-family: var(--font-mono); font-size: 12.5px; color: #e9edf3; }
-  .dl-compare { margin-top: 24px; background: var(--p-surface); border: 1px solid rgb(233 237 243 / .1); border-radius: 16px; padding: 20px 24px; display: grid; gap: 10px; }
-  .dl-compare__row { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; padding: 8px 0; border-top: 1px solid rgb(233 237 243 / .07); font-size: 14px; }
-  .dl-compare__row:first-child { border-top: none; color: #8891a1; font: 500 12px/1.2 var(--font-mono); text-transform: uppercase; }
-  .dl-compare__good { color: #5ab9fc; font-weight: 500; }
-  @media (max-width: 639px) { .dl-compare__row { grid-template-columns: 1fr; gap: 4px; } }
-
-  /* FAQ visual column */
-  .faq-brand-card {
-    background: var(--p-surface); border: 1px solid rgb(233 237 243 / .1);
-    border-radius: 16px; padding: 24px; display: grid; gap: 14px; align-content: start;
-  }
-  .faq-brand-card img { width: 100%; height: auto; border-radius: 10px; display: block; }
-
-  /* Menu preview panels */
-  .nav-preview {
-    background: #0d121c; border: 1px solid rgb(233 237 243 / .09);
-    border-radius: 10px; padding: 14px; display: grid; gap: 6px;
-    font: 500 13px/1.3 var(--font-mono); color: var(--p-accent);
-  }
-  .nav-preview span { color: var(--p-muted); font-weight: 400; }
-
-  /* Ensure close__word never clips vertically or overflows horizontally on mobile */
-  .closing__cta.close--word .close__word {
-    line-height: 1.05;
-    padding-top: 0.08em;
-    overflow: visible;
-    max-width: 100%;
-  }
-  @media (max-width: 639px) {
-    .closing__cta.close--word .section-head--split {
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 16px;
-    }
-    .closing__cta.close--word .btn {
-      max-width: 100%;
-    }
-    .closing__cta.close--word .close__word {
-      font-size: clamp(36px, 12vw, 64px);
-    }
-  }
-
-  .dl-toast {
-    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-    background: #131824; color: #e9edf3; border: 1px solid rgb(90 185 252 / .55);
-    padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 500;
-    z-index: 999; box-shadow: 0 12px 32px rgb(0 0 0 / .45);
-  }
-  .dl-toast[hidden] { display: none; }
-</style>
+  </script>
 </head>
-
 <body>
-<header class="nav">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top">
-      <img class="brand-svg" src="/favicon.svg" alt="" width="24" height="24">
-      <span>Hukam MP3</span>
-    </a>
-    <nav class="nav__links" aria-label="Main">
-      <div class="nav__item">
-        <a class="nav__link" href="#features">Features <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="nav__menu">
-          <div class="wrap grid">
-            <a class="menu-card span-4" href="#features">
-              <div class="nav-preview">320 kbps MP3<span>ID3 tags and cover art</span></div>
-              <span class="t-card">Bulk .txt queue</span>
-              <span class="t-small muted">Paste links or import a text file.</span>
-            </a>
-            <a class="menu-card span-4" href="#features">
-              <div class="nav-preview">Desktop → iOS → Android<span>Automatic retry order</span></div>
-              <span class="t-card">Multi-client fallback</span>
-              <span class="t-small muted">Retries mobile clients if web fails.</span>
-            </a>
-            <a class="menu-card span-4" href="#downloads">
-              <div class="nav-preview">2.97 MB Setup<span>Windows 10 and 11 x64</span></div>
-              <span class="t-card">Windows downloads</span>
-              <span class="t-small muted">NSIS installer or portable .exe.</span>
-            </a>
-          </div>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Sticky Crisp White Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="brand-lockup" aria-label="Hukam MP3 Home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+          <rect width="128" height="128" rx="32" fill="#111318"/>
+          <rect x="30" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+          <rect x="56.5" y="48" width="15" height="46" rx="7.5" fill="#E11D48"/>
+          <rect x="56.5" y="32" width="15" height="11" rx="5.5" fill="#FB7185"/>
+          <rect x="83" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark__main">Hukam</span>
+          <span class="brand-wordmark__tag">MP3</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#workflow">How it works</a>
+        <a href="#compare">Compare</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://labs.likehukam.com/" target="_blank" rel="noopener noreferrer" class="nav__labs">Hukam Labs ↗</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--sm dl-trigger" data-label="Windows Setup (2.97 MB)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Download Setup</span>
+        </a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+        </button>
       </div>
-      <div class="nav__item"><a class="nav__link" href="#downloads">Downloads</a></div>
-      <div class="nav__item"><a class="nav__link" href="#faq">FAQ</a></div>
-      <div class="nav__item"><a class="nav__link" href="https://labs.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam Labs</a></div>
-    </nav>
-    <div class="nav__actions">
-      <a class="nav__link" href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a class="btn btn--primary dl-trigger" href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download data-label="Windows Setup (2.97 MB)">Download setup</a>
     </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </button>
-  </div>
-</header>
+  </header>
 
-<main id="top">
-  <!-- HERO: Triptych (dealt) -->
-  <section class="hero hero--triptych" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="span-3">
-        <h1 id="hero-h">YouTube to MP3 on Windows</h1>
-        <p class="hero__lead">Save single songs or bulk .txt lists as 320 kbps MP3s with album art. Free 2.97 MB installer, zero ads.</p>
-      </div>
-
-      <div class="ly-collage span-6 start-4" role="img" aria-label="Hukam MP3 live download queue, bitrate selector, bulk .txt importer and multi-client fallback views">
-        <div class="ly-collage__set is-on">
-          <div class="ly-piece pc-queue" style="left: 4%; top: 6%; width: 58%">
-            <div class="pc-queue__head"><strong>Downloads</strong><span class="pc-queue__tag">320k Best</span></div>
-            <div class="pc-track">
-              <div class="pc-track__row"><b>Midnight Synthwave Session</b><span>Saved MP3</span></div>
-              <div class="pc-track__bar"><i style="width: 100%"></i></div>
-            </div>
-            <div class="pc-track">
-              <div class="pc-track__row"><b>Acoustic Sunset Live Mix</b><span>68% · 4.1 MB/s</span></div>
-              <div class="pc-track__bar"><i style="width: 68%"></i></div>
-            </div>
-            <div class="pc-track">
-              <div class="pc-track__row"><b>Focus Piano Study Radio</b><span>Queued</span></div>
-              <div class="pc-track__bar"><i style="width: 8%"></i></div>
-            </div>
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__copy">
+          <div class="hero__pill">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span>Version 2.0.0 · Windows 10 &amp; 11 (64-bit) · Free &amp; Open Source</span>
           </div>
 
-          <div class="ly-piece pc-qual" style="left: 48%; top: 14%; width: 48%">
-            <span class="pc-qual__lbl">MP3 quality</span>
-            <span class="pc-qual__vals">128k · 192k · 256k · <em>320k</em></span>
+          <h1 class="hero__title">
+            YouTube to 320 kbps MP3,<br />
+            <span class="hero__title-accent">right on Windows.</span>
+          </h1>
+
+          <p class="hero__lead">
+            Download single tracks or bulk <code>.txt</code> link lists with album art, automatic iOS &amp; Android fallback, and one-click engine updates. Free <strong>2.97 MB</strong> installer with zero ads and zero tracking.
+          </p>
+
+          <div class="hero__cta">
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.97 MB)">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Download Windows Setup</span>
+              <span class="btn__meta">2.97 MB</span>
+            </a>
+
+            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--lg dl-trigger" data-label="Portable .exe (10.47 MB)">
+              <span>Download Portable .exe</span>
+              <span class="btn__meta">10.47 MB</span>
+            </a>
           </div>
 
-          <div class="ly-piece pc-txt" style="left: 38%; top: 54%; width: 58%; height: 42%">
-            <span class="pc-txt__head">links.txt · Bulk import</span>
-            <span class="pc-txt__line">youtube.com/watch?v=jfKfPfyJRdk</span>
-            <span class="pc-txt__line">youtu.be/5qap5aO4i9A</span>
-            <span class="pc-txt__foot">3 unique links · ZIP ready</span>
-          </div>
-        </div>
-
-        <div class="ly-collage__set" aria-hidden="true">
-          <div class="ly-piece pc-fb" style="left: 4%; top: 8%; width: 60%">
-            <div class="pc-queue__head"><strong>Automatic fallback</strong><span class="pc-queue__tag">Active</span></div>
-            <div class="pc-fb__step"><span>1. Desktop client</span><em>Primary</em></div>
-            <div class="pc-fb__step"><span>2. Android VR &amp; TV</span><em>Fallback</em></div>
-            <div class="pc-fb__step"><span>3. iOS &amp; Safari</span><em>Fallback</em></div>
-            <div class="pc-fb__step"><span>4. Android mobile</span><em>Fallback</em></div>
-          </div>
-
-          <div class="ly-piece pc-txt" style="left: 42%; top: 58%; width: 54%; height: 38%">
-            <span class="pc-txt__head">Local cookies &amp; updates</span>
-            <span class="pc-txt__line">Stored privately on your PC</span>
-            <span class="pc-txt__foot">0 KB telemetry · MIT</span>
+          <div class="hero__facts">
+            <span>Direct CDN download</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>No Python or FFmpeg setup</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>0 KB telemetry</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>MIT License</span>
           </div>
         </div>
-      </div>
 
-      <div class="span-3 start-10 hero__cta">
-        <a class="btn btn--primary dl-trigger" href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download data-label="Windows Setup (2.97 MB)">Get Hukam MP3</a>
-      </div>
-    </div></div>
-  </section>
-
-  <!-- FEATURES: 2x2 Open Cards (.g2 = 2 screens) -->
-  <section class="section g2" id="features" aria-labelledby="features-h">
-    <div class="wrap">
-      <div class="group">
-        <div class="section-head">
-          <h2 id="features-h">Four desktop tools in Hukam MP3. <span class="muted">Built for 320 kbps audio on Windows.</span></h2>
-        </div>
-        <div class="grid">
-          <article class="card card--row card--open span-6">
-            <h3>MP3 batch queue for .txt files</h3>
-            <p>Paste dozens of YouTube videos, shorts or music links at once, or load a .txt file. Duplicates and broken lines are removed automatically.</p>
-            <div class="panel">
-              <div class="ui ui-panel app-mock">
-                <div class="app-mock__row"><strong>Import .txt list</strong><span class="app-mock__tag">18 unique links</span></div>
-                <div class="app-mock__row"><strong>Save workflow</strong><span class="app-mock__sub">Folder picker or ZIP export</span></div>
-                <div class="app-mock__row"><strong>Audio format</strong><span class="app-mock__tag">320 kbps MP3 + cover art</span></div>
+        <!-- Interactive Light-Framed Product Window Showcase -->
+        <div class="showcase">
+          <div class="app-window" role="region" aria-label="Interactive preview of the Hukam MP3 desktop app">
+            <div class="app-bar">
+              <div class="app-bar__brand">
+                <svg width="22" height="22" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+                  <rect width="128" height="128" rx="32" fill="#111318"/>
+                  <rect x="30" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+                  <rect x="56.5" y="48" width="15" height="46" rx="7.5" fill="#E11D48"/>
+                  <rect x="56.5" y="32" width="15" height="11" rx="5.5" fill="#FB7185"/>
+                  <rect x="83" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+                </svg>
+                <strong>Hukam MP3</strong>
               </div>
+
+              <div class="app-bar__tabs">
+                <button type="button" class="app-tab active" data-tab="download">Download</button>
+                <button type="button" class="app-tab" data-tab="settings">Settings</button>
+              </div>
+
+              <div class="app-bar__status">
+                <span class="dot-live" aria-hidden="true"></span>
+                <span>Ready</span>
+              </div>
+            </div>
+
+            <!-- Interactive Tab: Download -->
+            <div class="app-body" id="preview-download">
+              <div class="app-panel">
+                <div class="app-panel__head">
+                  <strong>Add YouTube Links</strong>
+                  <span class="pill-soft">3 links ready</span>
+                </div>
+                <div class="app-links">
+                  <div>https://www.youtube.com/watch?v=jfKfPfyJRdk</div>
+                  <div>https://youtu.be/5qap5aO4i9A</div>
+                  <div>https://music.youtube.com/watch?v=dQw4w9WgXcQ</div>
+                </div>
+                <div class="app-controls">
+                  <div class="seg" id="preview-quality" role="group" aria-label="MP3 bitrate preview">
+                    <button type="button" data-q="128">128k</button>
+                    <button type="button" data-q="192">192k</button>
+                    <button type="button" data-q="256">256k</button>
+                    <button type="button" data-q="320" class="active">320k Best</button>
+                  </div>
+                  <div class="folder-pill">📁 Music / Hukam YT MP3</div>
+                </div>
+              </div>
+
+              <div class="app-queue">
+                <div class="track">
+                  <div class="track__ico track__ico--done">✓</div>
+                  <div class="track__main">
+                    <div class="track__row">
+                      <strong>Lofi Hip Hop Radio (Beats to Study &amp; Relax)</strong>
+                      <span class="track__done">Saved MP3 · 320 kbps</span>
+                    </div>
+                    <div class="track__bar"><span style="width: 100%"></span></div>
+                  </div>
+                </div>
+
+                <div class="track">
+                  <div class="track__ico track__ico--active">♪</div>
+                  <div class="track__main">
+                    <div class="track__row">
+                      <strong>Midnight Synthwave Instrumental Mix</strong>
+                      <span class="track__live" id="preview-live-txt">Downloading · 68% · 4.2 MB/s</span>
+                    </div>
+                    <div class="track__bar"><span id="preview-live-bar" style="width: 68%"></span></div>
+                  </div>
+                </div>
+
+                <div class="track">
+                  <div class="track__ico">♪</div>
+                  <div class="track__main">
+                    <div class="track__row">
+                      <strong>Acoustic Sunset Sessions (Studio Audio)</strong>
+                      <span class="track__muted">Waiting in queue...</span>
+                    </div>
+                    <div class="track__bar"><span style="width: 0%"></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Tab: Settings -->
+            <div class="app-body hidden" id="preview-settings">
+              <div class="app-panel">
+                <div class="app-panel__head">
+                  <strong>YouTube Cookies</strong>
+                  <span class="pill-soft">Stored locally on your PC</span>
+                </div>
+                <p class="app-note">
+                  Paste Netscape cookies once for restricted videos or read directly from Chrome, Edge, or Firefox. If cookies expire, Hukam MP3 switches automatically to Android VR, iOS, and Android fallback.
+                </p>
+              </div>
+              <div class="app-panel">
+                <div class="setting-row"><span>Smart automatic fallback (Desktop → Android VR → iOS → Android)</span><span class="tag-on">ON</span></div>
+                <div class="setting-row"><span>Embed ID3 song metadata &amp; album cover art</span><span class="tag-on">ON</span></div>
+                <div class="setting-row"><span>One-click yt-dlp engine update (no reinstall)</span><span class="tag-on">READY</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (2x2 Airy Bento Grid on Paper Surface) -->
+    <section id="features" class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <h2>Four tools in one 2.97 MB Windows app.</h2>
+          <p>Clean interface, studio audio quality, and built-in recovery when YouTube changes things.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="bento-card__copy">
+              <h3>Bulk .txt link queue</h3>
+              <p>Paste 1 song or 100 at once, or import a <code>.txt</code> list. Duplicates and broken lines are cleaned automatically, and finished tracks can export to a folder or a single ZIP.</p>
+            </div>
+            <div class="mini-surface">
+              <div class="mini-row"><strong>links.txt imported</strong><span class="mini-badge">18 unique tracks</span></div>
+              <div class="mini-row"><span>Save option</span><span class="mini-mono">Folder or ZIP archive</span></div>
+              <div class="mini-row"><span>Audio output</span><span class="mini-mono">320 kbps MP3 + cover art</span></div>
             </div>
           </article>
 
-          <article class="card card--row card--open span-6">
-            <h3>Windows audio fallback engine</h3>
-            <p>When YouTube blocks a desktop stream, Hukam MP3 switches through Android VR, iOS and Android backends until the MP3 finishes.</p>
-            <div class="panel">
-              <div class="ui ui-panel app-mock">
-                <div class="app-mock__row"><strong>1. Desktop client</strong><span class="app-mock__sub">Primary stream</span></div>
-                <div class="app-mock__row"><strong>2. Android VR &amp; TV</strong><span class="app-mock__tag">Auto fallback</span></div>
-                <div class="app-mock__row"><strong>3. iOS &amp; Android mobile</strong><span class="app-mock__tag">Auto fallback</span></div>
+          <article class="bento-card">
+            <div class="bento-card__copy">
+              <h3>Automatic multi-client fallback</h3>
+              <p>If YouTube blocks the standard desktop stream, Hukam MP3 steps through Android VR, iOS, and Android backends until your MP3 completes cleanly.</p>
+            </div>
+            <div class="mini-surface">
+              <div class="pipe">
+                <span class="pipe__item">1. Desktop</span>
+                <span class="pipe__arr">→</span>
+                <span class="pipe__item">2. Android VR</span>
+                <span class="pipe__arr">→</span>
+                <span class="pipe__item">3. iOS</span>
+                <span class="pipe__arr">→</span>
+                <span class="pipe__item pipe__item--on">4. Android</span>
               </div>
+              <div class="mini-row"><span>Retry failed tracks</span><span class="mini-badge">1-click button</span></div>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-card__copy">
+              <h3>Private local cookies</h3>
+              <p>Need age-restricted or logged-in videos? Paste Netscape cookies once in Settings (saved only in your local AppData) or use your browser login with Windows DB lock recovery.</p>
+            </div>
+            <div class="mini-surface">
+              <div class="mini-row"><strong>custom_cookies.txt</strong><span class="mini-badge">Local PC only</span></div>
+              <div class="mini-row"><span>Expired cookie handling</span><span class="mini-mono">Auto fallback + prompt</span></div>
+              <div class="mini-row"><span>Telemetry sent</span><span class="mini-mono">0 KB</span></div>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-card__copy">
+              <h3>One-click engine updates</h3>
+              <p>Click <strong>Update Engine</strong> inside Settings whenever YouTube updates its player, with no app reinstall required. Portable FFmpeg sets itself up on first run automatically.</p>
+            </div>
+            <div class="mini-surface">
+              <div class="mini-row"><strong>yt-dlp sidecar</strong><span class="mini-badge">yt-dlp -U built in</span></div>
+              <div class="mini-row"><span>FFmpeg converter</span><span class="mini-mono">Auto-installed if missing</span></div>
+              <div class="mini-row"><span>Native runtime</span><span class="mini-mono">Rust + Tauri v2</span></div>
             </div>
           </article>
         </div>
       </div>
+    </section>
 
-      <div class="grid">
-        <article class="card card--row card--open span-6">
-          <h3>Local cookie storage on Windows</h3>
-          <p>Paste Netscape cookies once for restricted videos or read from Chrome, Edge or Firefox. If cookies expire, fallback takes over automatically.</p>
-          <div class="panel">
-            <div class="ui ui-panel app-mock">
-              <div class="app-mock__row"><strong>Custom Netscape cookies</strong><span class="app-mock__tag">Local AppData only</span></div>
-              <div class="app-mock__row"><strong>Browser lock recovery</strong><span class="app-mock__sub">Switches to fallback safely</span></div>
-              <div class="app-mock__row"><strong>Telemetry sent</strong><span class="app-mock__tag">0 KB</span></div>
-            </div>
-          </div>
-        </article>
+    <!-- 3-Step Workflow -->
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>From YouTube link to MP3 in three steps.</h2>
+        </div>
 
-        <article class="card card--row card--open span-6">
-          <h3>One-click yt-dlp app updater</h3>
-          <p>When YouTube changes its player, click Update engine inside Settings. Portable FFmpeg sets itself up on first run with no PATH edits.</p>
-          <div class="panel">
-            <div class="ui ui-panel app-mock">
-              <div class="app-mock__row"><strong>yt-dlp sidecar</strong><span class="app-mock__tag">One-click -U update</span></div>
-              <div class="app-mock__row"><strong>FFmpeg converter</strong><span class="app-mock__sub">Auto-installed if missing</span></div>
-              <div class="app-mock__row"><strong>Native binary</strong><span class="app-mock__tag">Rust + Tauri v2</span></div>
-            </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Install in 5 seconds</h3>
+            <p>Download the 2.97 MB Windows Setup or 10.47 MB portable .exe directly from this page. No Python or admin rights required.</p>
           </div>
-        </article>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Paste links or load .txt</h3>
+            <p>Drop in single YouTube videos, shorts, music links, or a bulk <code>.txt</code> list and select 128k, 192k, 256k, or 320k Best.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Save your MP3s</h3>
+            <p>Watch live progress and speed, then open your saved folder or export every completed MP3 into one clean ZIP file.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- MOMENT: word-highlight (dealt) -->
-  <section class="section statement" id="statement" data-moment="word-highlight" aria-label="Why a desktop app">
-    <div class="wrap">
-      <p class="t-label">Why Hukam MP3</p>
-      <p class="mo-wh__text">Online converters cap audio at 128 kbps, open pop-up ads and fail on long lists. Hukam MP3 runs locally on Windows in a <strong>2.97 MB</strong> native app with zero tracking.</p>
-    </div>
-  </section>
+    <!-- Comparison Table -->
+    <section id="compare" class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <h2>Hukam MP3 vs online web converters.</h2>
+        </div>
 
-  <!-- DOWNLOADS: Direct Website Downloads (1 screen) -->
-  <section class="section" id="downloads" aria-labelledby="downloads-h">
-    <div class="wrap">
-      <div class="section-head section-head--row">
+        <div class="table-card">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th class="col-brand">Hukam MP3 (Windows App)</th>
+                <th>Online Web Converters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ads &amp; pop-ups</td>
+                <td class="col-brand"><strong>Zero ads, completely clean</strong></td>
+                <td>Pop-ups, redirects, fake buttons</td>
+              </tr>
+              <tr>
+                <td>Audio bitrate</td>
+                <td class="col-brand"><strong>True 320 kbps + album cover art</strong></td>
+                <td>Usually capped at 128 kbps</td>
+              </tr>
+              <tr>
+                <td>Bulk .txt lists</td>
+                <td class="col-brand"><strong>Unlimited bulk queue + ZIP export</strong></td>
+                <td>One link at a time</td>
+              </tr>
+              <tr>
+                <td>Privacy &amp; speed</td>
+                <td class="col-brand"><strong>Runs 100% locally on your PC</strong></td>
+                <td>Remote servers &amp; tracking</td>
+              </tr>
+              <tr>
+                <td>Reliability</td>
+                <td class="col-brand"><strong>Multi-client fallback + 1-click update</strong></td>
+                <td>Often broken or rate-limited</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Downloads Section -->
+    <section id="downloads" class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">DIRECT DOWNLOADS · v2.0.0</span>
+          <h2>Download Hukam MP3 for Windows.</h2>
+          <p>Served directly from <strong>ytmp3.likehukam.com</strong> for instant downloads on Windows 10 and Windows 11 (64-bit).</p>
+        </div>
+
+        <div class="dl-grid">
+          <div class="dl-card dl-card--featured">
+            <div class="dl-card__top">
+              <span class="dl-tag dl-tag--dark">Recommended</span>
+              <span class="dl-size">2.97 MB</span>
+            </div>
+            <h3>Windows Setup Installer</h3>
+            <p>Standard NSIS installer that adds Start Menu and Desktop shortcuts plus a clean uninstaller. No admin privileges needed.</p>
+            <div class="dl-specs">
+              <div><span>File</span><code>HukamYTMP3Downloader-Setup-v2.0.0.exe</code></div>
+              <div>
+                <span>SHA-256</span>
+                <button type="button" class="hash-copy" data-hash="84855BF104F28B40405D511B2106472F624ED7EECCD697B1EE3A6C29ABFFAE49" title="Copy full SHA-256 checksum">
+                  <code>84855BF1...ABFFAE49</code>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--full dl-trigger" data-label="Windows Setup (2.97 MB)">
+              Download Windows Setup (2.97 MB)
+            </a>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-card__top">
+              <span class="dl-tag">No Install</span>
+              <span class="dl-size">10.47 MB</span>
+            </div>
+            <h3>Portable Standalone .exe</h3>
+            <p>Single self-contained executable that runs from your Desktop, USB drive, or any folder without modifying Windows.</p>
+            <div class="dl-specs">
+              <div><span>File</span><code>HukamYTMP3Downloader.exe</code></div>
+              <div>
+                <span>SHA-256</span>
+                <button type="button" class="hash-copy" data-hash="D3EB8EB76175597A383F0514C11617BC4537DD19140504B1CB2EFABAD5064CD6" title="Copy full SHA-256 checksum">
+                  <code>D3EB8EB7...D5064CD6</code>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--full dl-trigger" data-label="Portable .exe (10.47 MB)">
+              Download Portable .exe (10.47 MB)
+            </a>
+          </div>
+        </div>
+
+        <p class="mirror-line">
+          Need the source code or GitHub mirror?
+          <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">View GitHub Release v2.0.0 ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Open FAQ Grid -->
+    <section id="faq" class="section section--paper">
+      <div class="container">
+        <div class="section__head">
+          <h2>Frequently asked questions.</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3>Is Hukam MP3 really free and open source?</h3>
+            <p>Yes. It is released under the MIT license with zero ads, zero paywalls, and 0 KB of telemetry. Every line of code is public on GitHub.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Do I need to install Python or FFmpeg?</h3>
+            <p>No. Hukam MP3 is compiled in native Rust and automatically downloads portable yt-dlp and FFmpeg on first run if they are not already installed.</p>
+          </div>
+          <div class="faq-card">
+            <h3>What happens if YouTube changes something?</h3>
+            <p>Open Settings and click <strong>Update Engine</strong>. The built-in updater fetches the latest yt-dlp release in seconds without reinstalling the app.</p>
+          </div>
+          <div class="faq-card">
+            <h3>Are my custom YouTube cookies private?</h3>
+            <p>100%. Cookies stay strictly on your Windows PC inside local AppData and are never uploaded anywhere except YouTube when fetching your links.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA Band -->
+    <section class="closing-cta">
+      <div class="container closing-cta__box">
         <div>
-          <h2 id="downloads-h">Windows v2.0.0 downloads. <span class="muted">Direct files for Windows 10 and 11 (64-bit).</span></h2>
+          <h2>Ready for clean 320 kbps MP3 downloads?</h2>
+          <p>Download the 2.97 MB Windows installer and start saving tracks in seconds.</p>
         </div>
-        <a class="link" href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">View GitHub release</a>
+        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.97 MB)">
+          Download Windows Setup
+        </a>
       </div>
+    </section>
+  </main>
 
-      <div class="grid">
-        <div class="dl-box dl-box--primary span-6">
-          <div class="dl-box__top">
-            <img class="dl-box__icon" src="/icon-192.png" alt="Hukam MP3 Windows installer icon" width="44" height="44" loading="lazy">
-            <div>
-              <p class="t-label">Recommended</p>
-              <h3>Windows Setup Installer</h3>
-            </div>
-          </div>
-          <p class="dl-box__desc">Standard NSIS installer with Start Menu and Desktop shortcuts plus clean uninstall. Needs no admin rights.</p>
-          <ul class="dl-specs">
-            <li>File: <code>HukamYTMP3Downloader-Setup-v2.0.0.exe</code></li>
-            <li>Size: <code>2.97 MB</code> · SHA-256: <code>84855BF1...ABFFAE49</code></li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn btn--primary dl-trigger" href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download data-label="Windows Setup (2.97 MB)">Download setup<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-          </div>
-        </div>
-
-        <div class="dl-box span-6 start-7">
-          <div class="dl-box__top">
-            <img class="dl-box__icon" src="/icon-192.png" alt="Hukam MP3 portable executable icon" width="44" height="44" loading="lazy">
-            <div>
-              <p class="t-label">No install</p>
-              <h3>Portable Executable</h3>
-            </div>
-          </div>
-          <p class="dl-box__desc">Single standalone .exe that runs from any folder or USB drive without modifying Windows.</p>
-          <ul class="dl-specs">
-            <li>File: <code>HukamYTMP3Downloader.exe</code></li>
-            <li>Size: <code>10.47 MB</code> · SHA-256: <code>D3EB8EB7...D5064CD6</code></li>
-          </ul>
-          <div class="btn-row">
-            <a class="btn btn--secondary dl-trigger" href="/downloads/HukamYTMP3Downloader.exe" download data-label="Portable .exe (10.47 MB)">Download portable</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="ui ui-panel dl-compare" aria-label="Comparison between Hukam MP3 and online web converters">
-        <div class="dl-compare__row"><span>Comparison</span><span>Hukam MP3 desktop app</span><span>Online web converters</span></div>
-        <div class="dl-compare__row"><span>Audio quality</span><span class="dl-compare__good">320 kbps MP3 + cover art</span><span>Capped at 128 kbps</span></div>
-        <div class="dl-compare__row"><span>Bulk .txt lists</span><span class="dl-compare__good">Unlimited queue + ZIP export</span><span>One link at a time</span></div>
-        <div class="dl-compare__row"><span>Privacy &amp; ads</span><span class="dl-compare__good">0 KB telemetry, zero ads</span><span>Pop-ups and tracking</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ: Always-open answers + brand visual (1 screen) -->
-  <section class="section" id="faq" aria-labelledby="faq-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="faq-h">Hukam MP3 questions</h2>
-      </div>
-      <div class="grid grid--top">
-        <div class="faq span-7">
-          <div class="faq__item">
-            <h3>Is Hukam MP3 free and open source?</h3>
-            <p>Yes. It is released under the MIT license with no ads, no paid tiers and zero telemetry. Full source code lives on GitHub.</p>
-          </div>
-          <div class="faq__item">
-            <h3>Do I need Python or FFmpeg installed?</h3>
-            <p>No. Hukam MP3 is compiled in Rust and automatically downloads portable yt-dlp and FFmpeg on first use if they are missing.</p>
-          </div>
-          <div class="faq__item">
-            <h3>What if YouTube changes its player later?</h3>
-            <p>Open Settings and click Update engine. The downloader updates in seconds without reinstalling Hukam MP3.</p>
-          </div>
-          <div class="faq__item">
-            <h3>Are custom YouTube cookies private?</h3>
-            <p>Yes. Cookies are stored only inside your local Windows AppData folder and never leave your PC except to request your links from YouTube.</p>
-          </div>
-        </div>
-        <div class="faq-brand-card span-5 start-8">
-          <img src="/og-image.png" alt="Hukam MP3 Windows x64 2.97 MB installer overview" width="1200" height="630" loading="lazy">
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- FOOTER: close-word + footer-dark (dealt) -->
-<footer class="footer closing" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--word">
-      <div class="section-head--split">
-        <div>
-          <h2 id="close-h">Download Hukam MP3</h2>
-          <p class="t-lead">2.97 MB Windows installer · MIT license · Free forever.</p>
-        </div>
-        <a class="btn btn--primary dl-trigger" href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download data-label="Windows Setup (2.97 MB)">Download setup<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-      </div>
-      <p class="close__word" aria-hidden="true">Hukam MP3</p>
-    </div>
-
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-6 stack-5">
-          <a class="nav__logo" href="#top">
-            <img class="brand-svg" src="/favicon.svg" alt="" width="24" height="24">
-            <span>Hukam MP3</span>
+  <!-- Crisp Light Footer with Matching Bespoke Logo Lockup -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="/" class="brand-lockup" aria-label="Hukam MP3 Home">
+            <svg class="brand-mark" width="34" height="34" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+              <rect width="128" height="128" rx="32" fill="#111318"/>
+              <rect x="30" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+              <rect x="56.5" y="48" width="15" height="46" rx="7.5" fill="#E11D48"/>
+              <rect x="56.5" y="32" width="15" height="11" rx="5.5" fill="#FB7185"/>
+              <rect x="83" y="34" width="15" height="60" rx="7.5" fill="#FFFFFF"/>
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-wordmark__main">Hukam</span>
+              <span class="brand-wordmark__tag">MP3</span>
+            </span>
           </a>
-          <p class="footer__lede">Fast, private YouTube to 320 kbps MP3 downloader for Windows, built by Hukam Labs.</p>
+          <p class="footer__desc">Fast, private YouTube to 320 kbps MP3 downloader for Windows, built by <a href="https://labs.likehukam.com/" target="_blank" rel="noopener noreferrer">Hukam Labs</a>.</p>
         </div>
-        <div class="span-3 start-7 footer__col">
-          <h4>Downloads</h4>
-          <ul>
-            <li><a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download>Windows Setup (2.97 MB)</a></li>
-            <li><a href="/downloads/HukamYTMP3Downloader.exe" download>Portable .exe (10.47 MB)</a></li>
-            <li><a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">GitHub Releases</a></li>
-          </ul>
-        </div>
-        <div class="span-3 footer__col">
-          <h4>Hukam Labs</h4>
-          <ul>
-            <li><a href="https://labs.likehukam.com/" target="_blank" rel="noopener noreferrer">All Labs Projects</a></li>
-            <li><a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer">Source Code</a></li>
-            <li><a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Waleed Ahmad</a></li>
-          </ul>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Downloads</h4>
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download>Windows Setup (2.97 MB)</a>
+            <a href="/downloads/HukamYTMP3Downloader.exe" download>Portable .exe (10.47 MB)</a>
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+          </div>
+          <div class="footer__col">
+            <h4>Hukam Labs</h4>
+            <a href="https://labs.likehukam.com/" target="_blank" rel="noopener noreferrer">All Labs Projects</a>
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer">Source Code</a>
+            <a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Waleed Ahmad</a>
+          </div>
         </div>
       </div>
-      <div class="footer__legal">
-        <span>&copy; 2026 Hukam Labs · MIT License · ytmp3.likehukam.com</span>
-        <a href="/llms.txt">llms.txt</a>
+
+      <div class="footer__bottom">
+        <span>© 2026 Hukam Labs · Founded by Waleed Ahmad ("Hukam") · MIT License</span>
+        <div class="footer__meta">
+          <a href="/llms.txt">llms.txt</a>
+          <span>·</span>
+          <span>ytmp3.likehukam.com</span>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<div id="dl-toast" class="dl-toast" role="status" hidden></div>
-
-<!-- tasteskill Core Scripts -->
-<script type="module" src="/assets/system.js"></script>
-<script type="module" src="/assets/motion/motion.js"></script>
-<script type="module" src="/assets/layout/layout.js"></script>
-<script>
-  const toast = document.getElementById('dl-toast');
-  let tId;
-  document.querySelectorAll('.dl-trigger').forEach((el) => {
-    el.addEventListener('click', () => {
-      if (!toast) return;
-      toast.textContent = 'Starting download: Hukam MP3 — ' + (el.getAttribute('data-label') || 'v2.0.0');
-      toast.hidden = false;
-      clearTimeout(tId);
-      tId = setTimeout(() => { toast.hidden = true; }, 3800);
-    });
-  });
-</script>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>
