@@ -617,6 +617,13 @@
             <a href="https://github.com/hellohukam/yt-audio-extractor-gui" target="_blank" rel="noopener noreferrer">Source Code</a>
             <a href="https://likehukam.com/" target="_blank" rel="noopener noreferrer">Waleed Ahmad</a>
           </div>
+          <div class="footer__col">
+            <h4>Support &amp; Account</h4>
+            <a href="mailto:hello@likehukam.com">hello@likehukam.com</a>
+            <a href="https://wa.me/923426807645" target="_blank" rel="noopener noreferrer">WhatsApp: +92 342 6807645</a>
+            <a href="tel:+923426807645">Call: +92 342 6807645</a>
+            <button type="button" id="btn-open-auth" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;">Sign In / Create Account</button>
+          </div>
         </div>
       </div>
 
@@ -628,6 +635,40 @@
       </div>
     </div>
   </footer>
+
+  <!-- Account / Email OTP Modal (Supabase + Resend noreply@likehukam.com) -->
+  <div id="auth-modal" style="position:fixed;inset:0;z-index:1000;background:rgba(15,23,42,0.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px;">
+    <div style="width:100%;max-width:420px;background:#ffffff;border:1px solid #e2e8f0;border-radius:18px;padding:28px;box-shadow:0 24px 48px rgba(15,23,42,0.18);position:relative;">
+      <button type="button" id="auth-close" aria-label="Close" style="position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:8px;border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;cursor:pointer;font-size:18px;">×</button>
+      <h3 style="margin:0 0 6px;font-size:20px;color:#0f172a;">Hukam MP3 Account</h3>
+      <p style="margin:0 0 18px;font-size:13.5px;color:#475569;line-height:1.5;">Sign in or create your account with a 6-digit email code. Use this same account in the Windows desktop app.</p>
+
+      <div id="auth-step-email">
+        <label for="auth-email" style="display:block;font-size:13px;font-weight:600;color:#0f172a;margin-bottom:6px;">Email Address</label>
+        <input id="auth-email" type="email" placeholder="you@example.com" style="width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:14px;margin-bottom:12px;box-sizing:border-box;" />
+        <button type="button" id="auth-send-btn" style="width:100%;padding:11px 16px;border:0;border-radius:10px;background:#e11d48;color:#ffffff;font-weight:600;font-size:14px;cursor:pointer;">Send 6-Digit Code</button>
+      </div>
+
+      <div id="auth-step-code" style="display:none;">
+        <p id="auth-sent-to" style="margin:0 0 10px;font-size:13px;color:#0f172a;"></p>
+        <label for="auth-code" style="display:block;font-size:13px;font-weight:600;color:#0f172a;margin-bottom:6px;">6-Digit Code</label>
+        <input id="auth-code" type="text" inputmode="numeric" maxlength="6" placeholder="123456" style="width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:18px;letter-spacing:6px;text-align:center;font-family:monospace;margin-bottom:12px;box-sizing:border-box;" />
+        <button type="button" id="auth-verify-btn" style="width:100%;padding:11px 16px;border:0;border-radius:10px;background:#111318;color:#ffffff;font-weight:600;font-size:14px;cursor:pointer;">Verify &amp; Sign In</button>
+        <button type="button" id="auth-back-btn" style="width:100%;margin-top:8px;padding:8px;border:0;background:none;color:#64748b;font-size:13px;cursor:pointer;">Use a different email</button>
+      </div>
+
+      <div id="auth-step-profile" style="display:none;">
+        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px;margin-bottom:14px;">
+          <div style="font-size:12px;color:#64748b;">Signed in as</div>
+          <div id="auth-user-email" style="font-size:14px;font-weight:600;color:#0f172a;margin-bottom:6px;"></div>
+          <div style="font-size:12.5px;color:#475569;">Plan: <strong id="auth-user-plan" style="color:#059669;text-transform:uppercase;">FREE</strong> · Downloads: <strong id="auth-user-count">0</strong></div>
+        </div>
+        <button type="button" id="auth-logout-btn" style="width:100%;padding:10px 16px;border:1px solid #cbd5e1;border-radius:10px;background:#ffffff;color:#0f172a;font-weight:600;font-size:13.5px;cursor:pointer;">Sign Out</button>
+      </div>
+
+      <p id="auth-msg" style="margin:12px 0 0;font-size:12.5px;color:#e11d48;min-height:18px;"></p>
+    </div>
+  </div>
 
   <div id="toast" class="toast hidden" role="status"></div>
   <script type="module" src="/src/main.js"></script>

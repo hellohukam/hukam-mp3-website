@@ -87,3 +87,118 @@ document.querySelectorAll(".hash-copy").forEach((btn) => {
     }
   });
 });
+
+// Supabase Email OTP Account (shared with Windows Desktop App)
+const SUPABASE_FN_BASE = "https://qpmmuyvmpvicqmfimpnj.supabase.co/functions/v1";
+const authModal = document.getElementById("auth-modal");
+const openAuthBtn = document.getElementById("btn-open-auth");
+const closeAuthBtn = document.getElementById("auth-close");
+const stepEmail = document.getElementById("auth-step-email");
+const stepCode = document.getElementById("auth-step-code");
+const stepProfile = document.getElementById("auth-step-profile");
+const emailInput = document.getElementById("auth-email");
+const codeInput = document.getElementById("auth-code");
+const sendBtn = document.getElementById("auth-send-btn");
+const verifyBtn = document.getElementById("auth-verify-btn");
+const backBtn = document.getElementById("auth-back-btn");
+const logoutBtn = document.getElementById("auth-logout-btn");
+const authMsg = document.getElementById("auth-msg");
+const sentToEl = document.getElementById("auth-sent-to");
+
+function syncAuthModal() {
+  const saved = localStorage.getItem("hukam_mp3_session");
+  if (saved) {
+    try {
+      const s = JSON.parse(saved);
+      if (s?.user?.email) {
+        stepEmail.style.display = "none";
+        stepCode.style.display = "none";
+        stepProfile.style.display = "block";
+        document.getElementById("auth-user-email").textContent = s.user.email;
+        document.getElementById("auth-user-plan").textContent = (s.profile?.plan || "free").toUpperCase();
+        document.getElementById("auth-user-count").textContent = String(s.profile?.downloads_count ?? 0);
+        if (openAuthBtn) openAuthBtn.textContent = `Account (${s.user.email})`;
+        return;
+      }
+    } catch {}
+  }
+  stepEmail.style.display = "block";
+  stepCode.style.display = "none";
+  stepProfile.style.display = "none";
+  if (openAuthBtn) openAuthBtn.textContent = "Sign In / Create Account";
+}
+
+if (openAuthBtn && authModal) {
+  openAuthBtn.addEventListener("click", () => {
+    authMsg.textContent = "";
+    syncAuthModal();
+    authModal.style.display = "flex";
+  });
+}
+if (closeAuthBtn && authModal) {
+  closeAuthBtn.addEventListener("click", () => { authModal.style.display = "none"; });
+}
+if (backBtn) {
+  backBtn.addEventListener("click", () => {
+    stepCode.style.display = "none";
+    stepEmail.style.display = "block";
+    authMsg.textContent = "";
+  });
+}
+if (sendBtn) {
+  sendBtn.addEventListener("click", async () => {
+    const email = (emailInput?.value || "").trim();
+    authMsg.textContent = "";
+    sendBtn.disabled = true;
+    sendBtn.textContent = "Sending...";
+    try {
+      const res = await fetch(`${SUPABASE_FN_BASE}/send-otp`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Failed to send code");
+      sentToEl.textContent = `Code sent to ${email}`;
+      stepEmail.style.display = "none";
+      stepCode.style.display = "block";
+    } catch (err) {
+      authMsg.textContent = err.message || "Could not send code.";
+    } finally {
+      sendBtn.disabled = false;
+      sendBtn.textContent = "Send 6-Digit Code";
+    }
+  });
+}
+if (verifyBtn) {
+  verifyBtn.addEventListener("click", async () => {
+    const email = (emailInput?.value || "").trim();
+    const code = (codeInput?.value || "").trim();
+    authMsg.textContent = "";
+    verifyBtn.disabled = true;
+    verifyBtn.textContent = "Verifying...";
+    try {
+      const res = await fetch(`${SUPABASE_FN_BASE}/verify-otp`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, code }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Invalid code");
+      localStorage.setItem("hukam_mp3_session", JSON.stringify(data));
+      syncAuthModal();
+    } catch (err) {
+      authMsg.textContent = err.message || "Verification failed.";
+    } finally {
+      verifyBtn.disabled = false;
+      verifyBtn.textContent = "Verify & Sign In";
+    }
+  });
+}
+if (logoutBtn) {
+  logoutBtn.addEventListener("click", () => {
+    localStorage.removeItem("hukam_mp3_session");
+    syncAuthModal();
+  });
+}
+syncAuthModal();
