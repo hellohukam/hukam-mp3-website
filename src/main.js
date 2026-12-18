@@ -92,6 +92,7 @@ document.querySelectorAll(".hash-copy").forEach((btn) => {
 const SUPABASE_FN_BASE = "https://qpmmuyvmpvicqmfimpnj.supabase.co/functions/v1";
 const authModal = document.getElementById("auth-modal");
 const openAuthBtn = document.getElementById("btn-open-auth");
+const headerAuthBtn = document.getElementById("btn-header-auth");
 const closeAuthBtn = document.getElementById("auth-close");
 const stepEmail = document.getElementById("auth-step-email");
 const stepCode = document.getElementById("auth-step-code");
@@ -104,6 +105,13 @@ const backBtn = document.getElementById("auth-back-btn");
 const logoutBtn = document.getElementById("auth-logout-btn");
 const authMsg = document.getElementById("auth-msg");
 const sentToEl = document.getElementById("auth-sent-to");
+
+function openAuthModal() {
+  if (!authModal) return;
+  if (authMsg) authMsg.textContent = "";
+  syncAuthModal();
+  authModal.style.display = "flex";
+}
 
 function syncAuthModal() {
   const saved = localStorage.getItem("hukam_mp3_session");
@@ -118,6 +126,7 @@ function syncAuthModal() {
         document.getElementById("auth-user-plan").textContent = (s.profile?.plan || "free").toUpperCase();
         document.getElementById("auth-user-count").textContent = String(s.profile?.downloads_count ?? 0);
         if (openAuthBtn) openAuthBtn.textContent = `Account (${s.user.email})`;
+        if (headerAuthBtn) headerAuthBtn.textContent = s.user.email.split("@")[0];
         return;
       }
     } catch {}
@@ -126,17 +135,19 @@ function syncAuthModal() {
   stepCode.style.display = "none";
   stepProfile.style.display = "none";
   if (openAuthBtn) openAuthBtn.textContent = "Sign In / Create Account";
+  if (headerAuthBtn) headerAuthBtn.textContent = "Sign In";
 }
 
-if (openAuthBtn && authModal) {
-  openAuthBtn.addEventListener("click", () => {
-    authMsg.textContent = "";
-    syncAuthModal();
-    authModal.style.display = "flex";
-  });
-}
+if (openAuthBtn) openAuthBtn.addEventListener("click", openAuthModal);
+if (headerAuthBtn) headerAuthBtn.addEventListener("click", openAuthModal);
 if (closeAuthBtn && authModal) {
   closeAuthBtn.addEventListener("click", () => { authModal.style.display = "none"; });
+  authModal.addEventListener("click", (e) => {
+    if (e.target === authModal) authModal.style.display = "none";
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && authModal.style.display === "flex") authModal.style.display = "none";
+  });
 }
 if (backBtn) {
   backBtn.addEventListener("click", () => {

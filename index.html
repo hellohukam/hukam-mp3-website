@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows</title>
-  <meta name="description" content="Download YouTube videos, music, shorts, and bulk .txt lists as 320 kbps MP3 files with album art on Windows 10 & 11. Free 2.97 MB desktop app with zero ads, smart fallback, and 0 KB telemetry." />
+  <meta name="description" content="Download YouTube videos, music, shorts, and bulk .txt lists as 320 kbps MP3 files with album art on Windows 10 & 11. Free 2.98 MB desktop app with zero ads, smart fallback, and 0 KB telemetry." />
   <meta name="keywords" content="YouTube to MP3, YouTube to MP3 downloader Windows, 320 kbps MP3 converter, bulk YouTube to MP3, yt-dlp GUI Windows, free YouTube audio downloader, Hukam MP3, Hukam Labs" />
   <meta name="author" content="Waleed Ahmad (Hukam Labs)" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -27,19 +27,19 @@
   <meta property="og:site_name" content="Hukam MP3" />
   <meta property="og:url" content="https://ytmp3.likehukam.com/" />
   <meta property="og:title" content="Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows" />
-  <meta property="og:description" content="Save single songs or bulk .txt lists from YouTube as 320 kbps MP3s with album art. Free 2.97 MB Windows installer, zero ads, smart fallback, and 1-click updates." />
+  <meta property="og:description" content="Save single songs or bulk .txt lists from YouTube as 320 kbps MP3s with album art. Free 2.98 MB Windows installer, zero ads, smart fallback, and 1-click updates." />
   <meta property="og:image" content="https://ytmp3.likehukam.com/og-image.png" />
   <meta property="og:image:secure_url" content="https://ytmp3.likehukam.com/og-image.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows (2.97 MB Setup)" />
+  <meta property="og:image:alt" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows (2.98 MB Setup)" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://ytmp3.likehukam.com/" />
   <meta name="twitter:title" content="Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows" />
-  <meta name="twitter:description" content="Free 2.97 MB Windows desktop app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry." />
+  <meta name="twitter:description" content="Free 2.98 MB Windows desktop app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry." />
   <meta name="twitter:image" content="https://ytmp3.likehukam.com/og-image.png" />
   <meta name="twitter:image:alt" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
 
@@ -69,10 +69,10 @@
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Windows 10, Windows 11 (64-bit)",
         "softwareRequirements": "Windows 10 or Windows 11 (64-bit)",
-        "softwareVersion": "2.0.0",
-        "fileSize": "2.97MB",
+        "softwareVersion": "2.1.0",
+        "fileSize": "2.98MB",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "downloadUrl": "https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe",
+        "downloadUrl": "https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe",
         "url": "https://ytmp3.likehukam.com/",
         "image": "https://ytmp3.likehukam.com/og-image.png",
         "screenshot": "https://ytmp3.likehukam.com/og-image.png",
@@ -118,7 +118,7 @@
         "@type": "HowTo",
         "name": "How to download YouTube videos as 320 kbps MP3 on Windows",
         "step": [
-          { "@type": "HowToStep", "name": "Download Hukam MP3", "text": "Grab the 2.97 MB Windows Setup installer or 10.47 MB portable .exe directly from ytmp3.likehukam.com." },
+          { "@type": "HowToStep", "name": "Download Hukam MP3", "text": "Grab the 2.98 MB Windows Setup installer or 10.48 MB portable .exe directly from ytmp3.likehukam.com." },
           { "@type": "HowToStep", "name": "Add links or import a .txt list", "text": "Paste single or multiple YouTube URLs, or click Import .txt to load a bulk list." },
           { "@type": "HowToStep", "name": "Pick bitrate and save", "text": "Choose 128k, 192k, 256k, or 320k Best, click Download MP3, and save directly to a folder or export all tracks as a ZIP." }
         ]
@@ -164,7 +164,8 @@
       </nav>
 
       <div class="header__actions">
-        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--sm dl-trigger" data-label="Windows Setup (2.97 MB)">
+        <button type="button" id="btn-header-auth" class="btn btn--secondary btn--sm">Sign In</button>
+        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe" download class="btn btn--primary btn--sm dl-trigger" data-label="Windows Setup (2.98 MB)">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
@@ -190,7 +191,7 @@
         <div class="hero__copy">
           <div class="hero__pill">
             <span class="dot-live" aria-hidden="true"></span>
-            <span>Version 2.0.0 · Windows 10 &amp; 11 (64-bit) · Free &amp; Open Source</span>
+            <span>Version 2.1.0 · Windows 10 &amp; 11 (64-bit) · Free &amp; Open Source</span>
           </div>
 
           <h1 class="hero__title">
@@ -199,23 +200,23 @@
           </h1>
 
           <p class="hero__lead">
-            Download single tracks or bulk <code>.txt</code> link lists with album art, automatic iOS &amp; Android fallback, and one-click engine updates. Free <strong>2.97 MB</strong> installer with zero ads and zero tracking.
+            Download single tracks or bulk <code>.txt</code> link lists with album art, automatic iOS &amp; Android fallback, and one-click engine updates. Free <strong>2.98 MB</strong> installer with zero ads and zero tracking.
           </p>
 
           <div class="hero__cta">
-            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.97 MB)">
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.98 MB)">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                 <polyline points="7 10 12 15 17 10"/>
                 <line x1="12" y1="15" x2="12" y2="3"/>
               </svg>
               <span>Download Windows Setup</span>
-              <span class="btn__meta">2.97 MB</span>
+              <span class="btn__meta">2.98 MB</span>
             </a>
 
-            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--lg dl-trigger" data-label="Portable .exe (10.47 MB)">
+            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--lg dl-trigger" data-label="Portable .exe (10.48 MB)">
               <span>Download Portable .exe</span>
-              <span class="btn__meta">10.47 MB</span>
+              <span class="btn__meta">10.48 MB</span>
             </a>
           </div>
 
@@ -341,7 +342,7 @@
     <section id="features" class="section section--paper">
       <div class="container">
         <div class="section__head">
-          <h2>Four tools in one 2.97 MB Windows app.</h2>
+          <h2>Four tools in one 2.98 MB Windows app.</h2>
           <p>Clean interface, studio audio quality, and built-in recovery when YouTube changes things.</p>
         </div>
 
@@ -415,7 +416,7 @@
           <div class="step-card">
             <span class="step-num">01</span>
             <h3>Install in 5 seconds</h3>
-            <p>Download the 2.97 MB Windows Setup or 10.47 MB portable .exe directly from this page. No Python or admin rights required.</p>
+            <p>Download the 2.98 MB Windows Setup or 10.48 MB portable .exe directly from this page. No Python or admin rights required.</p>
           </div>
           <div class="step-card">
             <span class="step-num">02</span>
@@ -483,7 +484,7 @@
     <section id="downloads" class="section">
       <div class="container">
         <div class="section__head">
-          <span class="eyebrow">DIRECT DOWNLOADS · v2.0.0</span>
+          <span class="eyebrow">DIRECT DOWNLOADS · v2.1.0</span>
           <h2>Download Hukam MP3 for Windows.</h2>
           <p>Served directly from <strong>ytmp3.likehukam.com</strong> for instant downloads on Windows 10 and Windows 11 (64-bit).</p>
         </div>
@@ -492,29 +493,29 @@
           <div class="dl-card dl-card--featured">
             <div class="dl-card__top">
               <span class="dl-tag dl-tag--dark">Recommended</span>
-              <span class="dl-size">2.97 MB</span>
+              <span class="dl-size">2.98 MB</span>
             </div>
             <h3>Windows Setup Installer</h3>
             <p>Standard NSIS installer that adds Start Menu and Desktop shortcuts plus a clean uninstaller. No admin privileges needed.</p>
             <div class="dl-specs">
-              <div><span>File</span><code>HukamYTMP3Downloader-Setup-v2.0.0.exe</code></div>
+              <div><span>File</span><code>HukamYTMP3Downloader-Setup-v2.1.0.exe</code></div>
               <div>
                 <span>SHA-256</span>
-                <button type="button" class="hash-copy" data-hash="C3A0A49008F4CA94032229F6D0F42C93CC940F03FC9F1B709BEE7DC151F0037C" title="Copy full SHA-256 checksum">
+                <button type="button" class="hash-copy" data-hash="0D70716334DFCB46EE1FDB766614D38DE9892E208D66BE2377027A1B90576967" title="Copy full SHA-256 checksum">
                   <code>C3A0A490...51F0037C</code>
                   <span>Copy</span>
                 </button>
               </div>
             </div>
-            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--full dl-trigger" data-label="Windows Setup (2.97 MB)">
-              Download Windows Setup (2.97 MB)
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe" download class="btn btn--primary btn--full dl-trigger" data-label="Windows Setup (2.98 MB)">
+              Download Windows Setup (2.98 MB)
             </a>
           </div>
 
           <div class="dl-card">
             <div class="dl-card__top">
               <span class="dl-tag">No Install</span>
-              <span class="dl-size">10.47 MB</span>
+              <span class="dl-size">10.48 MB</span>
             </div>
             <h3>Portable Standalone .exe</h3>
             <p>Single self-contained executable that runs from your Desktop, USB drive, or any folder without modifying Windows.</p>
@@ -522,21 +523,21 @@
               <div><span>File</span><code>HukamYTMP3Downloader.exe</code></div>
               <div>
                 <span>SHA-256</span>
-                <button type="button" class="hash-copy" data-hash="4A39078B1A4D3285EDC16C502C8BCC42F8BA4D32DE50A0E3444E55DD4D14BC98" title="Copy full SHA-256 checksum">
+                <button type="button" class="hash-copy" data-hash="6EDE01B5A5E2E1FE84FB6CBD93AF0881D8D8C4D35E4192D38D7B08AAA2649DCD" title="Copy full SHA-256 checksum">
                   <code>4A39078B...4D14BC98</code>
                   <span>Copy</span>
                 </button>
               </div>
             </div>
-            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--full dl-trigger" data-label="Portable .exe (10.47 MB)">
-              Download Portable .exe (10.47 MB)
+            <a href="/downloads/HukamYTMP3Downloader.exe" download class="btn btn--secondary btn--full dl-trigger" data-label="Portable .exe (10.48 MB)">
+              Download Portable .exe (10.48 MB)
             </a>
           </div>
         </div>
 
         <p class="mirror-line">
           Need the source code or GitHub mirror?
-          <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">View GitHub Release v2.0.0 ↗</a>
+          <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer">View GitHub Release v2.1.0 ↗</a>
         </p>
       </div>
     </section>
@@ -574,9 +575,9 @@
       <div class="container closing-cta__box">
         <div>
           <h2>Ready for clean 320 kbps MP3 downloads?</h2>
-          <p>Download the 2.97 MB Windows installer and start saving tracks in seconds.</p>
+          <p>Download the 2.98 MB Windows installer and start saving tracks in seconds.</p>
         </div>
-        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.97 MB)">
+        <a href="/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe" download class="btn btn--primary btn--lg dl-trigger" data-label="Windows Setup (2.98 MB)">
           Download Windows Setup
         </a>
       </div>
@@ -607,9 +608,9 @@
         <div class="footer__cols">
           <div class="footer__col">
             <h4>Downloads</h4>
-            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe" download>Windows Setup (2.97 MB)</a>
-            <a href="/downloads/HukamYTMP3Downloader.exe" download>Portable .exe (10.47 MB)</a>
-            <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+            <a href="/downloads/HukamYTMP3Downloader-Setup-v2.1.0.exe" download>Windows Setup (2.98 MB)</a>
+            <a href="/downloads/HukamYTMP3Downloader.exe" download>Portable .exe (10.48 MB)</a>
+            <a href="https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.1.0" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
           </div>
           <div class="footer__col">
             <h4>Hukam Labs</h4>
