@@ -3,9 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows</title>
-  <meta name="description" content="Download YouTube videos, music, shorts, and bulk .txt lists as 320 kbps MP3 files with album art on Windows. Free 2.97 MB installer, zero ads, and zero telemetry." />
+  <title>Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows</title>
+  <meta name="description" content="Download YouTube videos, music, shorts, and bulk .txt lists as 320 kbps MP3 files with album art on Windows 10 & 11. Free 2.97 MB desktop app with zero ads, smart fallback, and 0 KB telemetry." />
+  <meta name="keywords" content="YouTube to MP3, YouTube to MP3 downloader Windows, 320 kbps MP3 converter, bulk YouTube to MP3, yt-dlp GUI Windows, free YouTube audio downloader, Hukam MP3, Hukam Labs" />
+  <meta name="author" content="Waleed Ahmad (Hukam Labs)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://ytmp3.likehukam.com/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Plain Text Summary" />
 
   <!-- Custom Favicons & Web Manifest -->
@@ -17,19 +21,27 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#ffffff" />
 
-  <!-- Open Graph & Twitter -->
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Discord, Telegram) -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Hukam MP3" />
   <meta property="og:url" content="https://ytmp3.likehukam.com/" />
-  <meta property="og:title" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
-  <meta property="og:description" content="Save single tracks or bulk .txt lists as 320 kbps MP3s with album art. Free 2.97 MB Windows installer, smart fallback, and one-click engine updates." />
+  <meta property="og:title" content="Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows" />
+  <meta property="og:description" content="Save single songs or bulk .txt lists from YouTube as 320 kbps MP3s with album art. Free 2.97 MB Windows installer, zero ads, smart fallback, and 1-click updates." />
   <meta property="og:image" content="https://ytmp3.likehukam.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://ytmp3.likehukam.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows (2.97 MB Setup)" />
+
+  <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
-  <meta name="twitter:description" content="Free 2.97 MB Windows app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry." />
+  <meta name="twitter:url" content="https://ytmp3.likehukam.com/" />
+  <meta name="twitter:title" content="Hukam MP3 — Free YouTube to 320 kbps MP3 Downloader for Windows" />
+  <meta name="twitter:description" content="Free 2.97 MB Windows desktop app for single and bulk YouTube to 320 kbps MP3 downloads. Zero ads, zero telemetry." />
   <meta name="twitter:image" content="https://ytmp3.likehukam.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Hukam MP3 — YouTube to 320 kbps MP3 Downloader for Windows" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,18 +56,35 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "name": "Hukam MP3",
+        "url": "https://ytmp3.likehukam.com/",
+        "description": "Official download website for Hukam MP3, a free YouTube to 320 kbps MP3 desktop downloader for Windows.",
+        "publisher": { "@type": "Organization", "name": "Hukam Labs", "url": "https://labs.likehukam.com/" }
+      },
+      {
         "@type": "SoftwareApplication",
         "name": "Hukam MP3",
         "alternateName": "Hukam YT MP3 Downloader Pro",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "softwareRequirements": "Windows 10 or Windows 11 (64-bit)",
         "softwareVersion": "2.0.0",
         "fileSize": "2.97MB",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "downloadUrl": "https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe",
         "url": "https://ytmp3.likehukam.com/",
         "image": "https://ytmp3.likehukam.com/og-image.png",
+        "screenshot": "https://ytmp3.likehukam.com/og-image.png",
         "license": "https://opensource.org/licenses/MIT",
+        "featureList": [
+          "320 kbps, 256 kbps, 192 kbps, and 128 kbps MP3 audio extraction with ID3 metadata and album cover art",
+          "Bulk YouTube URL paste and .txt file import/export with automatic deduplication",
+          "Automatic multi-client fallback across Desktop, Android VR, iOS, and Android backends",
+          "Private local Netscape custom cookies manager and browser login support",
+          "One-click yt-dlp engine updater and automatic first-run FFmpeg setup",
+          "Flexible save workflow with Save All to Folder and ZIP archive export"
+        ],
         "author": { "@type": "Person", "name": "Waleed Ahmad", "url": "https://likehukam.com/" },
         "publisher": { "@type": "Organization", "name": "Hukam Labs", "url": "https://labs.likehukam.com/" },
         "description": "Native Rust and Tauri desktop application for Windows that downloads single or bulk YouTube links as 320 kbps MP3 files with ID3 tags, album art, smart fallback, private cookies, and one-click engine updates."
@@ -594,8 +623,6 @@
       <div class="footer__bottom">
         <span>© 2026 Hukam Labs · Founded by Waleed Ahmad ("Hukam") · MIT License</span>
         <div class="footer__meta">
-          <a href="/llms.txt">llms.txt</a>
-          <span>·</span>
           <span>ytmp3.likehukam.com</span>
         </div>
       </div>

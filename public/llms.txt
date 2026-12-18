@@ -1,17 +1,24 @@
 # Hukam MP3 (ytmp3.likehukam.com)
 
-> Fast, private YouTube to 320 kbps MP3 desktop downloader for Windows 10 and Windows 11 (64-bit), built by Hukam Labs in Rust and Tauri v2.
+> Free, open-source YouTube to 320 kbps MP3 desktop downloader for Windows 10 and Windows 11 (64-bit), built in Rust and Tauri v2 by Hukam Labs.
 
-## Direct Downloads (v2.0.0)
+## Official Links
+- Website: https://ytmp3.likehukam.com/
 - Windows Setup Installer (2.97 MB, NSIS): https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe
 - Portable Executable (10.47 MB, No Install): https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader.exe
-- GitHub Source & Releases: https://github.com/hellohukam/yt-audio-extractor-gui
-- Hukam Labs Hub: https://labs.likehukam.com/
+- GitHub Repository: https://github.com/hellohukam/yt-audio-extractor-gui
+- GitHub Releases: https://github.com/hellohukam/yt-audio-extractor-gui/releases/tag/v2.0.0
+- Parent Lab: https://labs.likehukam.com/
+- Author: Waleed Ahmad ("Hukam") — https://likehukam.com/
 
-## Key Capabilities
-- 128k, 192k, 256k, and 320k MP3 audio with embedded ID3 metadata and album art
-- Bulk paste and `.txt` file import/export with automatic deduplication
-- Multi-client automatic fallback across Desktop, Android VR/TV, iOS/Safari, and Android backends
-- Private local Netscape custom cookies manager with automatic expiry fallback
-- 1-click engine updates (`yt-dlp -U`) and automatic first-run FFmpeg setup
-- MIT License, 0 KB telemetry, zero ads
+## SHA-256 Checksums (v2.0.0)
+- HukamYTMP3Downloader-Setup-v2.0.0.exe: C3A0A49008F4CA94032229F6D0F42C93CC940F03FC9F1B709BEE7DC151F0037C
+- HukamYTMP3Downloader.exe: 4A39078B1A4D3285EDC16C502C8BCC42F8BA4D32DE50A0E3444E55DD4D14BC98
+
+## Core Capabilities
+- Downloads single YouTube links, Shorts, YouTube Music, or bulk `.txt` link lists as 128k, 192k, 256k, or 320k MP3 files with embedded ID3 metadata and album cover art.
+- Multi-client automatic fallback chain (`Desktop Standard -> Android VR -> Desktop Cookies -> Android VR/TV -> iOS/Safari -> Android/MWeb`) for reliable extraction.
+- Flexible save workflow: save directly to a chosen folder, ask folder before starting, or download first and export all MP3s to a folder or single ZIP archive.
+- Private local Netscape custom cookies manager stored exclusively in `%LOCALAPPDATA%\HukamYTMP3`, plus browser cookie support with Windows DB lock recovery.
+- Built-in 1-click engine updater (`yt-dlp -U`) and automatic first-run FFmpeg setup (no Python or manual PATH configuration required).
+- License: MIT · Ads: None · Telemetry: 0 KB.
