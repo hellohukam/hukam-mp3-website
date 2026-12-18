@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#darkBg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="26" stroke="url(#bgGrad)" stroke-width="4" opacity="0.9"/>
+  <!-- Stylized audio wave + download note emblem -->
+  <rect x="26" y="54" width="10" height="24" rx="5" fill="#10b981" opacity="0.45"/>
+  <rect x="92" y="54" width="10" height="24" rx="5" fill="#10b981" opacity="0.45"/>
+  <path d="M54 34v36.5a11.5 11.5 0 1 1-7-10.6V39a5 5 0 0 1 4.2-4.9l28-4.5A5 5 0 0 1 85 34.5V65a11.5 11.5 0 1 1-7-10.6V39.6L54 43.4V34Z" fill="url(#bgGrad)"/>
+  <path d="M40 94h48" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+</svg>

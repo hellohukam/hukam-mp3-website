@@ -1,0 +1,15 @@
+{
+  "name": "hukam-mp3-website",
+  "version": "2.0.0",
+  "description": "Official dedicated website for Hukam MP3 (ytmp3.likehukam.com) — Fast, private YouTube to MP3 desktop app for Windows.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
