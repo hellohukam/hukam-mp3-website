@@ -1,0 +1,17 @@
+# Hukam MP3 (ytmp3.likehukam.com)
+
+> Fast, private YouTube to 320 kbps MP3 desktop downloader for Windows 10 and Windows 11 (64-bit), built by Hukam Labs in Rust and Tauri v2.
+
+## Direct Downloads (v2.0.0)
+- Windows Setup Installer (2.97 MB, NSIS): https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader-Setup-v2.0.0.exe
+- Portable Executable (10.47 MB, No Install): https://ytmp3.likehukam.com/downloads/HukamYTMP3Downloader.exe
+- GitHub Source & Releases: https://github.com/hellohukam/yt-audio-extractor-gui
+- Hukam Labs Hub: https://labs.likehukam.com/
+
+## Key Capabilities
+- 128k, 192k, 256k, and 320k MP3 audio with embedded ID3 metadata and album art
+- Bulk paste and `.txt` file import/export with automatic deduplication
+- Multi-client automatic fallback across Desktop, Android VR/TV, iOS/Safari, and Android backends
+- Private local Netscape custom cookies manager with automatic expiry fallback
+- 1-click engine updates (`yt-dlp -U`) and automatic first-run FFmpeg setup
+- MIT License, 0 KB telemetry, zero ads
